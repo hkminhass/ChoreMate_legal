@@ -1,2 +1,9 @@
 # ChoreMate_legal
-Legal documents for the ChoreMate app, including Privacy Policy and Terms &amp; Conditions.
+This repository contains the legal documents for the ChoreMate mobile application.
+
+## Documents
+- Privacy Policy
+- Terms & Conditions
+
+## Contact
+For any questions, contact: harneetkaurminhas@gmail.com
