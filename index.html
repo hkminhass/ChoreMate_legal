@@ -1,0 +1,41 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>ChoreMate Privacy Policy</title>
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      line-height: 1.7;
+      max-width: 850px;
+      margin: 40px auto;
+      padding: 0 20px;
+      color: #333;
+    }
+    h1, h2, h3 { color: #222; }
+    a { color: #2563eb; }
+  </style>
+</head>
+<body>
+  <main id="policy">Loading privacy policy...</main>
+
+  <script src="https://cdn.jsdelivr.net/npm/marked/marked.min.js"></script>
+  <script>
+    fetch('./privacy-policy.md')
+      .then(response => {
+        if (!response.ok) throw new Error('Could not load policy');
+        return response.text();
+      })
+      .then(markdown => {
+        document.getElementById('policy').innerHTML =
+          marked.parse(markdown);
+      })
+      .catch(() => {
+        document.getElementById('policy').textContent =
+          'Privacy policy could not be loaded. Please try again later.';
+      });
+  </script>
+</body>
+</html>
